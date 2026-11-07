@@ -6,6 +6,7 @@ Tested on:
 
 - [Digigram LX-DANTE](https://www.digigram.com/support/discontinued-products/discontinued-sound-cards/lx-dante-support/)
 - [Four Audio Astoria Dante PCI Express Card](https://www.getdante.com/product/four-audio-dante-pci-express-card/) (user-reported)
+- [Yamaha AIC128-D](https://usa.yamaha.com/products/proaudio/interfaces/aic128-d/index.html) (user-reported)
 
 ![dante-live dashboard](docs/dante-live-screenshot.png)
 
